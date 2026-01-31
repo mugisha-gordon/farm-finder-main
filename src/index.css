@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Earthy Farmers Palette */
+    --background: 45 30% 97%;
+    --foreground: 25 25% 15%;
+
+    --card: 45 40% 99%;
+    --card-foreground: 25 25% 15%;
+
+    --popover: 45 40% 99%;
+    --popover-foreground: 25 25% 15%;
+
+    /* Fresh Green Primary */
+    --primary: 142 55% 38%;
+    --primary-foreground: 45 40% 99%;
+
+    /* Warm Tan Secondary */
+    --secondary: 35 35% 88%;
+    --secondary-foreground: 25 25% 20%;
+
+    /* Soft Sage Muted */
+    --muted: 100 20% 92%;
+    --muted-foreground: 100 10% 40%;
+
+    /* Sunny Yellow Accent */
+    --accent: 42 95% 55%;
+    --accent-foreground: 25 30% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 30% 85%;
+    --input: 35 30% 85%;
+    --ring: 142 55% 38%;
+
+    --radius: 0.75rem;
+
+    /* Custom Farmer Colors */
+    --earth: 25 35% 28%;
+    --earth-light: 25 30% 45%;
+    --leaf: 142 55% 38%;
+    --leaf-light: 142 45% 55%;
+    --leaf-dark: 142 60% 25%;
+    --sun: 42 95% 55%;
+    --sun-light: 45 95% 70%;
+    --sky: 200 80% 55%;
+    --soil: 25 40% 22%;
+    --wheat: 40 60% 70%;
+    --tomato: 12 85% 55%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(142 55% 38%) 0%, hsl(142 45% 55%) 50%, hsl(42 95% 55%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(45 40% 99%) 0%, hsl(45 30% 97%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(42 95% 55%) 0%, hsl(35 95% 60%) 100%);
+    --gradient-earth: linear-gradient(135deg, hsl(25 35% 28%) 0%, hsl(25 30% 45%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsla(25 35% 28% / 0.1);
+    --shadow-card: 0 8px 30px -8px hsla(25 35% 28% / 0.15);
+    --shadow-hover: 0 12px 40px -12px hsla(142 55% 38% / 0.25);
+    --shadow-glow: 0 0 40px hsla(142 55% 38% / 0.2);
+
+    --sidebar-background: 45 30% 97%;
+    --sidebar-foreground: 25 25% 15%;
+    --sidebar-primary: 142 55% 38%;
+    --sidebar-primary-foreground: 45 40% 99%;
+    --sidebar-accent: 100 20% 92%;
+    --sidebar-accent-foreground: 25 25% 15%;
+    --sidebar-border: 35 30% 85%;
+    --sidebar-ring: 142 55% 38%;
+  }
+
+  .dark {
+    --background: 25 30% 8%;
+    --foreground: 45 30% 95%;
+
+    --card: 25 25% 12%;
+    --card-foreground: 45 30% 95%;
+
+    --popover: 25 25% 12%;
+    --popover-foreground: 45 30% 95%;
+
+    --primary: 142 50% 45%;
+    --primary-foreground: 25 30% 8%;
+
+    --secondary: 25 20% 20%;
+    --secondary-foreground: 45 30% 95%;
+
+    --muted: 25 15% 18%;
+    --muted-foreground: 45 20% 60%;
+
+    --accent: 42 90% 50%;
+    --accent-foreground: 25 30% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 20% 20%;
+    --input: 25 20% 20%;
+    --ring: 142 50% 45%;
+
+    --earth: 35 30% 70%;
+    --earth-light: 35 25% 55%;
+    --leaf: 142 50% 45%;
+    --leaf-light: 142 40% 55%;
+    --leaf-dark: 142 55% 35%;
+    --sun: 42 90% 50%;
+    --sun-light: 45 90% 60%;
+
+    --sidebar-background: 25 30% 10%;
+    --sidebar-foreground: 45 30% 95%;
+    --sidebar-primary: 142 50% 45%;
+    --sidebar-primary-foreground: 25 30% 8%;
+    --sidebar-accent: 25 15% 18%;
+    --sidebar-accent-foreground: 45 30% 95%;
+    --sidebar-border: 25 20% 20%;
+    --sidebar-ring: 142 50% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-card/80 backdrop-blur-md border border-white/20;
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-hover {
+    box-shadow: var(--shadow-hover);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background: var(--gradient-hero);
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 2s ease-in-out infinite;
+  }
+
+  .animate-grow {
+    animation: grow 0.5s ease-out;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  @keyframes grow {
+    0% { transform: scale(0.9); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FarmWise App</string>
+    <string name="title_activity_main">FarmWise App</string>
+    <string name="package_name">com.farmwise.app</string>
+    <string name="custom_url_scheme">com.farmwise.app</string>
+</resources>
